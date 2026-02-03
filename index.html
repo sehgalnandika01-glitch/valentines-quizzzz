@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For Kayaan 💘</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(#ffc0cb, #ffd6e8);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.95);
+      padding: 25px;
+      border-radius: 22px;
+      max-width: 420px;
+      width: 100%;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+      text-align: center;
+    }
+
+    h1 { color: #ff4d88; }
+
+    p { font-size: 15px; margin: 6px 0; }
+
+    button {
+      background: #ff4d88;
+      border: none;
+      padding: 12px 22px;
+      color: white;
+      border-radius: 25px;
+      font-size: 15px;
+      cursor: pointer;
+      margin-top: 18px;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 8px;
+      border-radius: 12px;
+      border: 1px solid #ccc;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    .question { text-align: left; margin-top: 16px; }
+
+    .hidden { display: none; }
+  </style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<div class="card" id="page1">
+  <h1>Hi babygurl 🥰</h1>
+  <p>kaise ho?</p>
+  <p>yeh apke liye chotu sa gift 💝</p>
+  <p>— <b>Nandika</b></p>
+
+<p style="margin-top:10px;">Play this before you start 🎧💞</p>
+
+<audio controls>
+  <source src="https://cdn.pixabay.com/audio/2022/03/15/audio_3b8a1b1c0a.mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
+ 
+ <button onclick="goToQuiz()">Start the Quiz 💌</button>
+</div>
+
+<!-- PAGE 2 -->
+<div class="card hidden" id="page2">
+  <h1>Let’s see 😌</h1>
+
+  <form action="https://formsubmit.co/YOUR_REAL_EMAIL_HERE" method="POST">
+    <input type="hidden" name="_captcha" value="false">
+
+    <div class="question">
+      <p><b>1. When did we start talking properly?</b></p>
+      <input type="text" name="Started Talking" required>
+    </div>
+
+    <div class="question">
+      <p><b>2. When did we officially become “us”?</b></p>
+      <input type="text" name="Official Date" required>
+    </div>
+
+    <div class="question">
+      <p><b>3. When did you realise your feelings for me?</b></p>
+      <textarea rows="3" name="Feelings Realised" required></textarea>
+    </div>
+
+    <div class="question">
+      <p><b>4. Why do you love me?</b></p>
+      <textarea rows="3" name="Why Love" required></textarea>
+    </div>
+
+    <button type="submit" onclick="setTimeout(finalMessage, 500)">Submit 💘</button>
+  </form>
+</div>
+
+<script>
+  function goToQuiz() {
+    document.getElementById("page1").classList.add("hidden");
+    document.getElementById("page2").classList.remove("hidden");
+  }
+
+  function finalMessage() {
+    alert(
+      "haw you don't know me at all ☹️\n\n" +
+      "chlo koini m phir bhi apki valentine bnjaungi,\n" +
+      "banjau na??? 💗\n\n" +
+      "— Nandika"
+    );
+  }
+</script>
+
+</body>
+</html>
